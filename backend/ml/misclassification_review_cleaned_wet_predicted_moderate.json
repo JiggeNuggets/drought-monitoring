@@ -1,0 +1,138 @@
+{
+  "generated_at": "2026-05-17T11:15:59.610875+00:00",
+  "model_key": "cleaned",
+  "model_path": "backend/ml/models/soil_moisture_mobilenetv2_cleaned.keras",
+  "model_name": "soil_surface_mobilenetv2",
+  "dataset_source": "backend/dataset/processed",
+  "image_size": {
+    "width": 224,
+    "height": 224
+  },
+  "class_names": [
+    "dry",
+    "moderate",
+    "wet"
+  ],
+  "review_focus": "true wet predicted as moderate",
+  "count": 16,
+  "review_sample_dir": "backend/ml/review_samples/cleaned/wet_predicted_moderate",
+  "decision_guide": {
+    "recommend_promotion": "If most samples are borderline wet/moderate.",
+    "do_not_promote_yet": "If many samples are clearly wet.",
+    "next_phase": "If acceptable, recommend Phase 5K promotion."
+  },
+  "records": [
+    {
+      "file_path": "backend/dataset/processed/wet/20250427_220058_jpg.jpg",
+      "true_label": "wet",
+      "predicted_label": "moderate",
+      "confidence": 0.6692472100257874,
+      "review_note": "Clearly wet; shiny saturated mud surface."
+    },
+    {
+      "file_path": "backend/dataset/processed/wet/20250427_220103_jpg.jpg",
+      "true_label": "wet",
+      "predicted_label": "moderate",
+      "confidence": 0.6391908526420593,
+      "review_note": "Clearly wet; reflective mud clods."
+    },
+    {
+      "file_path": "backend/dataset/processed/wet/20250427_220343_jpg.jpg",
+      "true_label": "wet",
+      "predicted_label": "moderate",
+      "confidence": 0.5592337250709534,
+      "review_note": "Clearly wet; glossy mud with dark wet cracks."
+    },
+    {
+      "file_path": "backend/dataset/processed/wet/20250427_220056_jpg.jpg",
+      "true_label": "wet",
+      "predicted_label": "moderate",
+      "confidence": 0.5560319423675537,
+      "review_note": "Clearly wet; smooth shiny mud texture."
+    },
+    {
+      "file_path": "backend/dataset/processed/wet/kaggle_40-100_40-100_20b_jpg.jpg",
+      "true_label": "wet",
+      "predicted_label": "moderate",
+      "confidence": 0.5354352593421936,
+      "review_note": "Borderline wet/moderate; damp field soil but not strongly saturated."
+    },
+    {
+      "file_path": "backend/dataset/processed/wet/20250427_220421_jpg.jpg",
+      "true_label": "wet",
+      "predicted_label": "moderate",
+      "confidence": 0.5314632654190063,
+      "review_note": "Clearly wet; shiny saturated mud."
+    },
+    {
+      "file_path": "backend/dataset/processed/wet/20250427_220332_jpg.jpg",
+      "true_label": "wet",
+      "predicted_label": "moderate",
+      "confidence": 0.5271731615066528,
+      "review_note": "Clearly wet; reflective muddy surface."
+    },
+    {
+      "file_path": "backend/dataset/processed/wet/20250427_220237_jpg.jpg",
+      "true_label": "wet",
+      "predicted_label": "moderate",
+      "confidence": 0.5234287977218628,
+      "review_note": "Clearly wet; glossy mud and saturated clods."
+    },
+    {
+      "file_path": "backend/dataset/processed/wet/20250427_220220_jpg.jpg",
+      "true_label": "wet",
+      "predicted_label": "moderate",
+      "confidence": 0.5217002630233765,
+      "review_note": "Clearly wet; shiny smooth mud."
+    },
+    {
+      "file_path": "backend/dataset/processed/wet/20250427_220205_jpg.jpg",
+      "true_label": "wet",
+      "predicted_label": "moderate",
+      "confidence": 0.5083141326904297,
+      "review_note": "Clearly wet; saturated, reflective mud."
+    },
+    {
+      "file_path": "backend/dataset/processed/wet/20250427_220357_jpg.jpg",
+      "true_label": "wet",
+      "predicted_label": "moderate",
+      "confidence": 0.5015085339546204,
+      "review_note": "Clearly wet; wet clods with surface shine."
+    },
+    {
+      "file_path": "backend/dataset/processed/wet/20250427_220101_jpg.jpg",
+      "true_label": "wet",
+      "predicted_label": "moderate",
+      "confidence": 0.46891331672668457,
+      "review_note": "Clearly wet; glossy saturated mud texture."
+    },
+    {
+      "file_path": "backend/dataset/processed/wet/20250427_220330_jpg.jpg",
+      "true_label": "wet",
+      "predicted_label": "moderate",
+      "confidence": 0.4547109603881836,
+      "review_note": "Clearly wet; reflective wet mud and dark cracks."
+    },
+    {
+      "file_path": "backend/dataset/processed/wet/20250427_220427_jpg.jpg",
+      "true_label": "wet",
+      "predicted_label": "moderate",
+      "confidence": 0.4484889805316925,
+      "review_note": "Clearly wet; smooth, saturated mud area."
+    },
+    {
+      "file_path": "backend/dataset/processed/wet/20250427_220338_jpg.jpg",
+      "true_label": "wet",
+      "predicted_label": "moderate",
+      "confidence": 0.42184796929359436,
+      "review_note": "Clearly wet; glossy clumped mud."
+    },
+    {
+      "file_path": "backend/dataset/processed/wet/20250427_220416_jpg.jpg",
+      "true_label": "wet",
+      "predicted_label": "moderate",
+      "confidence": 0.3946307301521301,
+      "review_note": "Clearly wet; shiny wet clods and saturated soil."
+    }
+  ]
+}

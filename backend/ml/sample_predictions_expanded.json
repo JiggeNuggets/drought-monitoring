@@ -1,0 +1,362 @@
+[
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170032_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.8619126677513123
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170034_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.917932391166687
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170038_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.8948680758476257
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170043_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.7359840273857117
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170045_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.6098516583442688
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170049_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.8575552701950073
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170053_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.7976309657096863
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170104_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.8036580085754395
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170108_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.5944597125053406
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170112_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.7458627820014954
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170131_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.7218970656394958
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170133_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.8415727615356445
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170136_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.8330981731414795
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170138_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.48667359352111816
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170140_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.5862224698066711
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170144_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "moderate",
+    "confidence": 0.5972604751586914
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170147_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.6156984567642212
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170149_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.753546416759491
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170157_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.9404951333999634
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170159_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.7666979432106018
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170201_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.8996483087539673
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170205_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.9703776240348816
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170207_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.8814796209335327
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170209_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "moderate",
+    "confidence": 0.4941955804824829
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170213_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.8951858282089233
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170216_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.8766731023788452
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170218_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.8046102523803711
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170220_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.9536424279212952
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170222_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.9896932244300842
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170229_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.749213457107544
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170231_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.7335482239723206
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170233_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.6027604341506958
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170235_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.8837661743164062
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170238_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.6489643454551697
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170241_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.8195149898529053
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170243_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.9102542996406555
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170246_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.8895602226257324
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170248_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.5561292171478271
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170251_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.8823785781860352
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170253_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.7201361060142517
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170300_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "moderate",
+    "confidence": 0.6106594204902649
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170302_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.8201427459716797
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170345_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.8205310106277466
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170348_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.9068405628204346
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170350_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.914500892162323
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170352_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.8412781357765198
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170354_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.7363957762718201
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170359_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.6218252778053284
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170402_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.7908122539520264
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170405_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.9457632303237915
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170409_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.9838703870773315
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170412_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.8479382395744324
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170415_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.9506500363349915
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170418_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "moderate",
+    "confidence": 0.8366920948028564
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170420_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "moderate",
+    "confidence": 0.7725841403007507
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170422_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.47855719923973083
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170425_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "moderate",
+    "confidence": 0.5337156653404236
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170428_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "dry",
+    "confidence": 0.6923074722290039
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170431_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "moderate",
+    "confidence": 0.5331874489784241
+  },
+  {
+    "file_path": "backend/dataset/processed/dry/20250428_170434_jpg.jpg",
+    "true_label": "dry",
+    "predicted_label": "moderate",
+    "confidence": 0.6517930626869202
+  }
+]

@@ -1,0 +1,43 @@
+# v0 sandbox internal files
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+.snowflake/
+.v0-trash/
+.vercel/
+
+# Environment variables
+.env
+.env*.local
+backend/.env
+**/.env
+**/.env.local
+
+# Common ignores
+node_modules
+.next/
+.DS_Store
+.vercel
+__pycache__/
+*.py[cod]
+
+# Dataset files
+backend/dataset/raw/
+backend/dataset/processed/
+backend/dataset/hf_soil_dataset/
+backend/dataset/external/
+*.zip
+
+# Local ML outputs
+backend/ml/models/
+backend/ml/checkpoints/
+
+# Runtime scan uploads
+backend/app/storage/uploads/
+.venv/
+venv/
+backend/.venv/
+backend/venv/
+__pycache__/
+*.pyc
+.env

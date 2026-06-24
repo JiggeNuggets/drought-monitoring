@@ -1,0 +1,23 @@
+{
+  "model_name": "soil_surface_mobilenetv2",
+  "image_size": {
+    "width": 224,
+    "height": 224
+  },
+  "batch_size": 4,
+  "epochs": 5,
+  "validation_split": 0.2,
+  "class_names": [
+    "dry",
+    "moderate",
+    "wet"
+  ],
+  "training_accuracy": 0.8545647263526917,
+  "validation_accuracy": 0.9276595711708069,
+  "training_date": "2026-05-13T13:23:18.876115+00:00",
+  "dataset_source": "Processed Mendeley Wet/Moderate/Dry soil image dataset in backend/dataset/processed",
+  "limitation": "visible soil surface classification only",
+  "model_path": "backend/ml/models/soil_moisture_mobilenetv2.keras",
+  "base_model": "MobileNetV2",
+  "base_model_trainable": false
+}

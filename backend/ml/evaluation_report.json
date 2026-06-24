@@ -1,0 +1,77 @@
+{
+  "generated_at": "2026-05-14T03:31:25.361135+00:00",
+  "model_name": "soil_surface_mobilenetv2",
+  "model_path": "backend/ml/models/soil_moisture_mobilenetv2.keras",
+  "dataset_source": "Processed Mendeley Wet/Moderate/Dry soil image dataset in backend/dataset/processed",
+  "image_size": {
+    "width": 224,
+    "height": 224
+  },
+  "batch_size": 4,
+  "class_names": [
+    "dry",
+    "moderate",
+    "wet"
+  ],
+  "class_counts": {
+    "dry": 387,
+    "moderate": 384,
+    "wet": 406
+  },
+  "total_images_evaluated": 1177,
+  "metrics": {
+    "accuracy": 0.8751062022090059,
+    "correct_predictions": 1030,
+    "total_predictions": 1177,
+    "per_class": {
+      "dry": {
+        "precision": 0.9381720430107527,
+        "recall": 0.9018087855297158,
+        "f1_score": 0.9196310935441371,
+        "support": 387
+      },
+      "moderate": {
+        "precision": 0.9211356466876972,
+        "recall": 0.7604166666666666,
+        "f1_score": 0.833095577746077,
+        "support": 384
+      },
+      "wet": {
+        "precision": 0.7971311475409836,
+        "recall": 0.958128078817734,
+        "f1_score": 0.8702460850111856,
+        "support": 406
+      }
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "dry",
+      "moderate",
+      "wet"
+    ],
+    "matrix": [
+      [
+        349,
+        13,
+        25
+      ],
+      [
+        18,
+        292,
+        74
+      ],
+      [
+        5,
+        12,
+        389
+      ]
+    ]
+  },
+  "prediction_distribution": {
+    "dry": 372,
+    "wet": 488,
+    "moderate": 317
+  },
+  "limitation": "visible soil surface classification only"
+}

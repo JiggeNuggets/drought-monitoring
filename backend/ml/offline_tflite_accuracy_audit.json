@@ -1,0 +1,260 @@
+{
+  "model_input_details": [
+    {
+      "name": "serving_default_input_layer_1:0",
+      "shape": "[  1 224 224   3]",
+      "dtype": "<class 'numpy.float32'>",
+      "quantization": "(0.0, 0)"
+    }
+  ],
+  "model_output_details": [
+    {
+      "name": "StatefulPartitionedCall_1:0",
+      "shape": "[1 3]",
+      "dtype": "<class 'numpy.float32'>",
+      "quantization": "(0.0, 0)"
+    }
+  ],
+  "class_names": [
+    "dry",
+    "moderate",
+    "wet"
+  ],
+  "sample_count": 10,
+  "raw_preprocessing_mismatch_count": 0,
+  "wrong_0_1_normalization_mismatch_count": 5,
+  "double_mobilenet_preprocessing_mismatch_count": 5,
+  "mean_confidence_difference_raw": 1e-06,
+  "samples": [
+    {
+      "file_path": "backend/dataset/processed/dry/20250428_170032_jpg.jpg",
+      "true_label": "dry",
+      "backend_keras_prediction": "dry",
+      "backend_keras_confidence": 0.82727,
+      "tflite_raw_prediction": "dry",
+      "tflite_raw_confidence": 0.82727,
+      "confidence_difference": 0.0,
+      "tflite_0_1_prediction_if_wrongly_normalized": "wet",
+      "tflite_0_1_confidence_if_wrongly_normalized": 0.741815,
+      "tflite_mobilenet_prediction_if_double_preprocessed": "wet",
+      "tflite_mobilenet_confidence_if_double_preprocessed": 0.782549,
+      "backend_probs": {
+        "dry": 0.82727,
+        "moderate": 0.055224,
+        "wet": 0.117506
+      },
+      "tflite_probs": {
+        "dry": 0.82727,
+        "moderate": 0.055224,
+        "wet": 0.117506
+      }
+    },
+    {
+      "file_path": "backend/dataset/processed/dry/20250428_170034_jpg.jpg",
+      "true_label": "dry",
+      "backend_keras_prediction": "dry",
+      "backend_keras_confidence": 0.846438,
+      "tflite_raw_prediction": "dry",
+      "tflite_raw_confidence": 0.846434,
+      "confidence_difference": 4e-06,
+      "tflite_0_1_prediction_if_wrongly_normalized": "wet",
+      "tflite_0_1_confidence_if_wrongly_normalized": 0.744085,
+      "tflite_mobilenet_prediction_if_double_preprocessed": "wet",
+      "tflite_mobilenet_confidence_if_double_preprocessed": 0.786722,
+      "backend_probs": {
+        "dry": 0.846438,
+        "moderate": 0.03457,
+        "wet": 0.118992
+      },
+      "tflite_probs": {
+        "dry": 0.846434,
+        "moderate": 0.034571,
+        "wet": 0.118995
+      }
+    },
+    {
+      "file_path": "backend/dataset/processed/dry/20250428_170038_jpg.jpg",
+      "true_label": "dry",
+      "backend_keras_prediction": "dry",
+      "backend_keras_confidence": 0.761922,
+      "tflite_raw_prediction": "dry",
+      "tflite_raw_confidence": 0.761918,
+      "confidence_difference": 4e-06,
+      "tflite_0_1_prediction_if_wrongly_normalized": "wet",
+      "tflite_0_1_confidence_if_wrongly_normalized": 0.749964,
+      "tflite_mobilenet_prediction_if_double_preprocessed": "wet",
+      "tflite_mobilenet_confidence_if_double_preprocessed": 0.779532,
+      "backend_probs": {
+        "dry": 0.761922,
+        "moderate": 0.04877,
+        "wet": 0.189308
+      },
+      "tflite_probs": {
+        "dry": 0.761918,
+        "moderate": 0.048771,
+        "wet": 0.189311
+      }
+    },
+    {
+      "file_path": "backend/dataset/processed/moderate/20250427_225958_jpg.jpg",
+      "true_label": "moderate",
+      "backend_keras_prediction": "moderate",
+      "backend_keras_confidence": 0.507389,
+      "tflite_raw_prediction": "moderate",
+      "tflite_raw_confidence": 0.507388,
+      "confidence_difference": 1e-06,
+      "tflite_0_1_prediction_if_wrongly_normalized": "wet",
+      "tflite_0_1_confidence_if_wrongly_normalized": 0.749475,
+      "tflite_mobilenet_prediction_if_double_preprocessed": "wet",
+      "tflite_mobilenet_confidence_if_double_preprocessed": 0.750749,
+      "backend_probs": {
+        "dry": 0.280562,
+        "moderate": 0.507389,
+        "wet": 0.212049
+      },
+      "tflite_probs": {
+        "dry": 0.280562,
+        "moderate": 0.507388,
+        "wet": 0.21205
+      }
+    },
+    {
+      "file_path": "backend/dataset/processed/moderate/20250427_230002_jpg.jpg",
+      "true_label": "moderate",
+      "backend_keras_prediction": "moderate",
+      "backend_keras_confidence": 0.623859,
+      "tflite_raw_prediction": "moderate",
+      "tflite_raw_confidence": 0.62386,
+      "confidence_difference": 1e-06,
+      "tflite_0_1_prediction_if_wrongly_normalized": "wet",
+      "tflite_0_1_confidence_if_wrongly_normalized": 0.743217,
+      "tflite_mobilenet_prediction_if_double_preprocessed": "wet",
+      "tflite_mobilenet_confidence_if_double_preprocessed": 0.751447,
+      "backend_probs": {
+        "dry": 0.364433,
+        "moderate": 0.623859,
+        "wet": 0.011708
+      },
+      "tflite_probs": {
+        "dry": 0.364432,
+        "moderate": 0.62386,
+        "wet": 0.011708
+      }
+    },
+    {
+      "file_path": "backend/dataset/processed/moderate/20250427_230005_jpg.jpg",
+      "true_label": "moderate",
+      "backend_keras_prediction": "wet",
+      "backend_keras_confidence": 0.717654,
+      "tflite_raw_prediction": "wet",
+      "tflite_raw_confidence": 0.717657,
+      "confidence_difference": 3e-06,
+      "tflite_0_1_prediction_if_wrongly_normalized": "wet",
+      "tflite_0_1_confidence_if_wrongly_normalized": 0.748698,
+      "tflite_mobilenet_prediction_if_double_preprocessed": "wet",
+      "tflite_mobilenet_confidence_if_double_preprocessed": 0.75512,
+      "backend_probs": {
+        "dry": 0.104583,
+        "moderate": 0.177763,
+        "wet": 0.717654
+      },
+      "tflite_probs": {
+        "dry": 0.104582,
+        "moderate": 0.177761,
+        "wet": 0.717657
+      }
+    },
+    {
+      "file_path": "backend/dataset/processed/wet/20250427_201040_jpg.jpg",
+      "true_label": "wet",
+      "backend_keras_prediction": "wet",
+      "backend_keras_confidence": 0.963674,
+      "tflite_raw_prediction": "wet",
+      "tflite_raw_confidence": 0.963675,
+      "confidence_difference": 1e-06,
+      "tflite_0_1_prediction_if_wrongly_normalized": "wet",
+      "tflite_0_1_confidence_if_wrongly_normalized": 0.754048,
+      "tflite_mobilenet_prediction_if_double_preprocessed": "wet",
+      "tflite_mobilenet_confidence_if_double_preprocessed": 0.798244,
+      "backend_probs": {
+        "dry": 0.020514,
+        "moderate": 0.015812,
+        "wet": 0.963674
+      },
+      "tflite_probs": {
+        "dry": 0.020513,
+        "moderate": 0.015812,
+        "wet": 0.963675
+      }
+    },
+    {
+      "file_path": "backend/dataset/processed/wet/20250427_201308_jpg.jpg",
+      "true_label": "wet",
+      "backend_keras_prediction": "wet",
+      "backend_keras_confidence": 0.960847,
+      "tflite_raw_prediction": "wet",
+      "tflite_raw_confidence": 0.960848,
+      "confidence_difference": 1e-06,
+      "tflite_0_1_prediction_if_wrongly_normalized": "wet",
+      "tflite_0_1_confidence_if_wrongly_normalized": 0.756332,
+      "tflite_mobilenet_prediction_if_double_preprocessed": "wet",
+      "tflite_mobilenet_confidence_if_double_preprocessed": 0.792635,
+      "backend_probs": {
+        "dry": 0.006765,
+        "moderate": 0.032388,
+        "wet": 0.960847
+      },
+      "tflite_probs": {
+        "dry": 0.006765,
+        "moderate": 0.032387,
+        "wet": 0.960848
+      }
+    },
+    {
+      "file_path": "backend/dataset/processed/wet/20250427_201312_jpg.jpg",
+      "true_label": "wet",
+      "backend_keras_prediction": "wet",
+      "backend_keras_confidence": 0.998002,
+      "tflite_raw_prediction": "wet",
+      "tflite_raw_confidence": 0.998002,
+      "confidence_difference": 0.0,
+      "tflite_0_1_prediction_if_wrongly_normalized": "wet",
+      "tflite_0_1_confidence_if_wrongly_normalized": 0.751028,
+      "tflite_mobilenet_prediction_if_double_preprocessed": "wet",
+      "tflite_mobilenet_confidence_if_double_preprocessed": 0.791985,
+      "backend_probs": {
+        "dry": 0.001435,
+        "moderate": 0.000564,
+        "wet": 0.998002
+      },
+      "tflite_probs": {
+        "dry": 0.001435,
+        "moderate": 0.000564,
+        "wet": 0.998002
+      }
+    },
+    {
+      "file_path": "backend/dataset/processed/wet/20250427_201322_jpg.jpg",
+      "true_label": "wet",
+      "backend_keras_prediction": "wet",
+      "backend_keras_confidence": 0.989646,
+      "tflite_raw_prediction": "wet",
+      "tflite_raw_confidence": 0.989646,
+      "confidence_difference": 0.0,
+      "tflite_0_1_prediction_if_wrongly_normalized": "wet",
+      "tflite_0_1_confidence_if_wrongly_normalized": 0.75147,
+      "tflite_mobilenet_prediction_if_double_preprocessed": "wet",
+      "tflite_mobilenet_confidence_if_double_preprocessed": 0.781009,
+      "backend_probs": {
+        "dry": 0.001558,
+        "moderate": 0.008796,
+        "wet": 0.989646
+      },
+      "tflite_probs": {
+        "dry": 0.001558,
+        "moderate": 0.008795,
+        "wet": 0.989646
+      }
+    }
+  ]
+}

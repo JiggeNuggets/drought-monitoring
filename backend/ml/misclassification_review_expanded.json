@@ -1,0 +1,1385 @@
+{
+  "generated_at": "2026-05-17T10:08:02.097313+00:00",
+  "model_key": "expanded",
+  "model_path": "backend/ml/models/soil_moisture_mobilenetv2_expanded.keras",
+  "model_name": "soil_surface_mobilenetv2",
+  "dataset_source": "backend/dataset/processed",
+  "image_size": {
+    "width": 224,
+    "height": 224
+  },
+  "class_names": [
+    "dry",
+    "moderate",
+    "wet"
+  ],
+  "review_focus": [
+    "wet predicted as moderate",
+    "dry predicted as moderate",
+    "moderate predicted as dry or wet"
+  ],
+  "counts": {
+    "wet_predicted_moderate": 90,
+    "dry_predicted_moderate": 90,
+    "moderate_predicted_wrong": 10
+  },
+  "source_counts": {
+    "wet_predicted_moderate": {
+      "kaggle_imported": 7,
+      "existing_processed": 83
+    },
+    "dry_predicted_moderate": {
+      "kaggle_imported": 9,
+      "existing_processed": 81
+    },
+    "moderate_predicted_wrong": {
+      "kaggle_imported": 6,
+      "existing_processed": 4
+    }
+  },
+  "total_review_records": 190,
+  "review_sample_root": "backend/ml/review_samples/expanded",
+  "decision_guide": {
+    "keep_expanded_model": "If many wet images look visually moderate, keep the expanded model.",
+    "do_not_promote_yet": "If many wet images are clearly wet but predicted moderate, do not promote yet.",
+    "promote_with_caution": "If the mistakes are mostly borderline, promote the expanded model with caution."
+  },
+  "groups": {
+    "wet_predicted_moderate": [
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220157_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.9550496339797974,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220249_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.9344248175621033,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220205_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.9296460151672363,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220208_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.9233465194702148,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220139_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.9184943437576294,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220101_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.907575249671936,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220357_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.9028589725494385,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220200_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.895548939704895,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220222_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.8900470733642578,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/kaggle_40-100_40-100_Z3_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.8677617907524109,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220356_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.8640701174736023,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220143_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.8627668619155884,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220235_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.8609552979469299,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220421_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.8585929870605469,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220103_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.8564632534980774,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220148_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.8475183844566345,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220151_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.8417267203330994,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220203_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.8416152596473694,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220056_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.8336668014526367,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220220_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.8270712494850159,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220058_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.8262898921966553,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220334_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.8108384013175964,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220406_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.8057776689529419,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220408_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.802510678768158,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220401_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.7979687452316284,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220411_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.7958686351776123,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/kaggle_40-100_40-100_19b_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.7894541025161743,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220416_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.7852144241333008,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220353_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.7777018547058105,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220343_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.7712549567222595,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220242_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.7711343765258789,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220427_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.7606446743011475,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220330_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.757331371307373,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220105_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.7569631338119507,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220336_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.7511785626411438,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/kaggle_40-100_40-100_20b_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.7506910562515259,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_202043_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.7497302889823914,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220227_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.7477553486824036,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220338_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.7261380553245544,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220225_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.7093440294265747,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220317 (1)_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.7022574543952942,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220424_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.6952399015426636,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_215849_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.6906989812850952,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220214_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.6884035468101501,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220332_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.6756214499473572,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220340_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.6656677722930908,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220011_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.665564239025116,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_215956_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.6641824245452881,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220237_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.6625391244888306,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220415_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.6597135066986084,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220153_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.6524041295051575,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/kaggle_40-100_40-100_2C_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.6511078476905823,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220245_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.6480569243431091,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220331_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.6448547840118408,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220400_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.6428672671318054,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220048_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.6426903605461121,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/kaggle_40-100_40-100_25b_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.6346616744995117,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220321_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.6260010600090027,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220233_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.6025007963180542,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_215900_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.6024344563484192,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220311_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.6008135676383972,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220306_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.5934640169143677,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_215616_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.5884271264076233,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_202232_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.5809141397476196,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220354_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.5781975984573364,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_215717_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.5757125616073608,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220313_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.5612983107566833,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220304_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.5602113604545593,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220317_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.5429213047027588,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220231_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.5414354205131531,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220308_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.5393638610839844,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220404_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.5342057943344116,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_215700_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.5327606797218323,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220257_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.5262869000434875,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220316_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.5153820514678955,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_211349_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.5138433575630188,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_215711_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.5095965266227722,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220252_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.5023483037948608,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220346_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.49651530385017395,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220347_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.4874756634235382,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220259_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.4849068820476532,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220005_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.48322850465774536,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/kaggle_40-100_40-100_X3_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.48182958364486694,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220325_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.4766356945037842,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220247_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.47645705938339233,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/kaggle_40-100_40-100_3_2733076_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.46070829033851624,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_215752_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.44930070638656616,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220045_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.4338795840740204,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_215754_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.41739916801452637,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/wet/20250427_220314_jpg.jpg",
+        "true_label": "wet",
+        "predicted_label": "moderate",
+        "confidence": 0.36132216453552246,
+        "notes": "Check whether this image is clearly wet or visually closer to moderate."
+      }
+    ],
+    "dry_predicted_moderate": [
+      {
+        "file_path": "backend/dataset/processed/dry/kaggle_11-20_10-20_I3_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.9326092004776001,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/kaggle_11-20_10-20_G1_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.9193136096000671,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_195736_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.8825263381004333,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_195832_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.8785892128944397,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_195712_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.8607732653617859,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_195835_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.8583625555038452,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_195856_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.8507629036903381,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_211057_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.8442354798316956,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_170418_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.8366920948028564,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_171724_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.8327169418334961,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_195738_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.817503035068512,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_211154_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.81522536277771,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_200016_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.8146810531616211,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_211255_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.8078089356422424,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_211237_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.7945078611373901,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_211051_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.7940891981124878,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_170420_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.7725841403007507,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_171654_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.7651338577270508,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_211233_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.7508156299591064,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_211144_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.7473079562187195,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_211152_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.7389118671417236,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_210633_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.7387451529502869,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_210635_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.7361817955970764,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/kaggle_0-10_0-10_Q1Kel3Gambar3_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.7337620854377747,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_195704_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.717264711856842,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_211200_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.7129170894622803,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_211232_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.7079502940177917,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/kaggle_11-20_10-20_Q2Kel2Titik4_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.70271235704422,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_210955_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.7018421292304993,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_171643_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.7008652091026306,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_171329_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.6971638798713684,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_171646_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.6930357217788696,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_210951_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.6910895705223083,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_195945_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.6887626051902771,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/kaggle_11-20_10-20_P1_jpeg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.6821597814559937,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/kaggle_11-20_10-20_H1_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.6746469736099243,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_195734_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.674613356590271,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_171110_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.6542130708694458,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_170434_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.6517930626869202,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_200007_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.6319687962532043,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_195859_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.6272837519645691,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_210733_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.6236441731452942,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_195817_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.620763897895813,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_171703_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.6186399459838867,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_171641_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.6146910786628723,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_170300_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.6106594204902649,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_210953_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.60780268907547,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_195909_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.60747891664505,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_211005_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.6068006157875061,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_200015_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.6066964268684387,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_170144_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5972604751586914,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_195725_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5813472867012024,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_211203_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5813077092170715,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_171647_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5740873217582703,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_211002_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5711811184883118,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_195702_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.570052444934845,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_210737_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.565231442451477,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_171338_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5634317398071289,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_211156_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5631881356239319,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_211253_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5612730383872986,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_211240_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5564860105514526,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_211014_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5544503331184387,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_195953_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5483229160308838,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_195912_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5461510419845581,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_211250_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5414036512374878,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_171111_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5389136672019958,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_170425_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5337156653404236,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_171711_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5334227085113525,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_170431_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5331874489784241,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_171250_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5298829078674316,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_171306_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5267070531845093,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_171708_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5260293483734131,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_195820_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.521806538105011,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_210746_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5180655717849731,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_211049_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5164527297019958,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_195800_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5078067183494568,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_171308_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5066521167755127,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_211235_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5064598321914673,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_171328_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5055611729621887,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_200001_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.5039693117141724,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_170209_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.4941955804824829,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_195628_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.49166354537010193,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_200002_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.48402538895606995,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_195748_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.47531047463417053,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_171705_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.4692995846271515,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_211246_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.4631975591182709,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/kaggle_0-10_0-10_Q1Kel5Gambar5.JPG_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.4629647731781006,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/kaggle_0-10_0-10_A1_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.4291437566280365,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/20250428_195925_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.4251135289669037,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      },
+      {
+        "file_path": "backend/dataset/processed/dry/kaggle_11-20_10-20_Q2Kel2Titik5_jpg.jpg",
+        "true_label": "dry",
+        "predicted_label": "moderate",
+        "confidence": 0.4226825535297394,
+        "notes": "Check whether this image is clearly dry or visually closer to moderate."
+      }
+    ],
+    "moderate_predicted_wrong": [
+      {
+        "file_path": "backend/dataset/processed/moderate/20250427_230213_jpg.jpg",
+        "true_label": "moderate",
+        "predicted_label": "wet",
+        "confidence": 0.8194113373756409,
+        "notes": "Check whether the moderate label is visually defensible."
+      },
+      {
+        "file_path": "backend/dataset/processed/moderate/kaggle_21-40_20-40_13a_jpg.jpg",
+        "true_label": "moderate",
+        "predicted_label": "dry",
+        "confidence": 0.6908692717552185,
+        "notes": "Check whether the moderate label is visually defensible."
+      },
+      {
+        "file_path": "backend/dataset/processed/moderate/20250428_010433_jpg.jpg",
+        "true_label": "moderate",
+        "predicted_label": "dry",
+        "confidence": 0.6574092507362366,
+        "notes": "Check whether the moderate label is visually defensible."
+      },
+      {
+        "file_path": "backend/dataset/processed/moderate/20250428_010436_jpg.jpg",
+        "true_label": "moderate",
+        "predicted_label": "dry",
+        "confidence": 0.6448608636856079,
+        "notes": "Check whether the moderate label is visually defensible."
+      },
+      {
+        "file_path": "backend/dataset/processed/moderate/kaggle_21-40_20-40_16bC_jpg.jpg",
+        "true_label": "moderate",
+        "predicted_label": "dry",
+        "confidence": 0.6264320015907288,
+        "notes": "Check whether the moderate label is visually defensible."
+      },
+      {
+        "file_path": "backend/dataset/processed/moderate/20250427_230543_jpg.jpg",
+        "true_label": "moderate",
+        "predicted_label": "dry",
+        "confidence": 0.6214146614074707,
+        "notes": "Check whether the moderate label is visually defensible."
+      },
+      {
+        "file_path": "backend/dataset/processed/moderate/kaggle_21-40_20-40_Z4_jpg.jpg",
+        "true_label": "moderate",
+        "predicted_label": "dry",
+        "confidence": 0.5426461100578308,
+        "notes": "Check whether the moderate label is visually defensible."
+      },
+      {
+        "file_path": "backend/dataset/processed/moderate/kaggle_21-40_20-40_K3_jpg.jpg",
+        "true_label": "moderate",
+        "predicted_label": "dry",
+        "confidence": 0.5326760411262512,
+        "notes": "Check whether the moderate label is visually defensible."
+      },
+      {
+        "file_path": "backend/dataset/processed/moderate/kaggle_21-40_20-40_P4_jpeg.jpg",
+        "true_label": "moderate",
+        "predicted_label": "dry",
+        "confidence": 0.5015788674354553,
+        "notes": "Check whether the moderate label is visually defensible."
+      },
+      {
+        "file_path": "backend/dataset/processed/moderate/kaggle_21-40_20-40_4_jpg.jpg",
+        "true_label": "moderate",
+        "predicted_label": "dry",
+        "confidence": 0.46060872077941895,
+        "notes": "Check whether the moderate label is visually defensible."
+      }
+    ]
+  }
+}

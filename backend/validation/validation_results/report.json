@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-05-12T15:53:23.174627+00:00",
+  "scope": "Visible soil surface classification only. Not a soil moisture percentage.",
+  "totals": {
+    "images_tested": 0,
+    "correct_predictions": 0,
+    "incorrect_predictions": 0,
+    "errors": 0,
+    "accuracy": 0.0
+  },
+  "per_class": {
+    "dry": {
+      "total": 0,
+      "correct": 0,
+      "accuracy": null
+    },
+    "moderate": {
+      "total": 0,
+      "correct": 0,
+      "accuracy": null
+    },
+    "wet": {
+      "total": 0,
+      "correct": 0,
+      "accuracy": null
+    }
+  },
+  "misclassified": [],
+  "errors": [],
+  "per_file": []
+}

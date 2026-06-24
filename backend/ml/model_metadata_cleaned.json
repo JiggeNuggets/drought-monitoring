@@ -1,0 +1,43 @@
+{
+  "model_name": "soil_surface_mobilenetv2",
+  "image_size": {
+    "width": 224,
+    "height": 224
+  },
+  "batch_size": 4,
+  "epochs": 10,
+  "epochs_completed": 8,
+  "best_epoch": 5,
+  "validation_split": 0.2,
+  "class_names": [
+    "dry",
+    "moderate",
+    "wet"
+  ],
+  "training_accuracy": 0.8694390654563904,
+  "validation_accuracy": 0.8410852551460266,
+  "best_validation_accuracy": 0.9224806427955627,
+  "class_counts": {
+    "dry": 457,
+    "moderate": 416,
+    "wet": 419
+  },
+  "class_weights": {
+    "dry": 0.9423778264040846,
+    "moderate": 1.0352564102564104,
+    "wet": 1.0278440731901353
+  },
+  "training_date": "2026-05-17T10:52:53.000222+00:00",
+  "dataset_source": "Cleaned processed dry/moderate/wet soil image dataset in backend/dataset/processed",
+  "limitation": "visible soil surface classification only",
+  "model_path": "backend/ml/models/soil_moisture_mobilenetv2_cleaned.keras",
+  "base_model": "MobileNetV2",
+  "base_model_trainable": false,
+  "training_mode": "cleaned",
+  "expanded_training": false,
+  "cleaned_training": true,
+  "early_stopping": true,
+  "restore_best_weights": true,
+  "save_best_validation_model_only": true,
+  "training_time_seconds": 335.04
+}

@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-05-17T10:33:16.476206+00:00",
+  "dataset_root": "C:\\Users\\wapak\\Downloads\\drought-monitoring-system-v0\\backend\\dataset",
+  "supported_extensions": [
+    ".jpeg",
+    ".jpg",
+    ".png",
+    ".webp"
+  ],
+  "summary": {
+    "total_files": 1292,
+    "total_supported_images": 1292,
+    "total_readable_images": 1292,
+    "total_unreadable_images": 0,
+    "total_unsupported_files": 0
+  },
+  "classes": {
+    "dry": {
+      "label": "Dry Soil",
+      "total_files": 457,
+      "supported_images": 457,
+      "readable_images": 457,
+      "unreadable_images": 0,
+      "unsupported_files": 0
+    },
+    "moderate": {
+      "label": "Moderate Soil",
+      "total_files": 416,
+      "supported_images": 416,
+      "readable_images": 416,
+      "unreadable_images": 0,
+      "unsupported_files": 0
+    },
+    "wet": {
+      "label": "Wet Soil",
+      "total_files": 419,
+      "supported_images": 419,
+      "readable_images": 419,
+      "unreadable_images": 0,
+      "unsupported_files": 0
+    }
+  },
+  "unreadable_files": [],
+  "unsupported_files": []
+}
